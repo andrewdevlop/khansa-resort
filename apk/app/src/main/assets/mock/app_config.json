@@ -1,0 +1,14 @@
+{
+  "logoText": "ARTA HOTEL",
+  "guestName": "Mr. Wijaya",
+  "backgroundUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&q=80",
+  "backgroundMorning": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1920&q=80",
+  "backgroundAfternoon": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=80",
+  "backgroundEvening": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80",
+  "backgroundNight": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1920&q=80",
+  "welcomeTitle": "Dear Guest",
+  "welcomeSubtitle": "Welcome to Arta Hotel",
+  "welcomeVideoUrl": null,
+  "settingPin": "1234",
+  "rollingIntervalSec": 6
+}

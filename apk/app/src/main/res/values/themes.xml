@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme for the Compose-for-TV app. No ActionBar; dark background so the
+         splash and first frame don't flash white on TV. -->
+    <style name="Theme.HotelTV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/hotel_bg</item>
+        <item name="android:statusBarColor">@color/hotel_bg</item>
+        <item name="android:navigationBarColor">@color/hotel_bg</item>
+    </style>
+</resources>

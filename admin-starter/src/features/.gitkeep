@@ -1,0 +1,5 @@
+# Logika per domain/entity (dari PRD). 1 folder per domain, isinya:
+#   api.js     - endpoint domain ini
+#   hooks.js   - react-query hooks (useXList, useXById, useCreateX, useUpdateX, useDeleteX)
+#   schema.js  - zod schema validasi
+# Contoh: features/users/, features/products/

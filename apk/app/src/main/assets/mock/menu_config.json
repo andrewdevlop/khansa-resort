@@ -1,0 +1,10 @@
+[
+  {"id": "tv", "label": "TV", "icon": "ic_tv", "route": "tv", "order": 1, "enabled": true},
+  {"id": "hotel_profile", "label": "Hotel Profile", "icon": "ic_hotel_profile", "route": "hotel_profile", "order": 2, "enabled": true},
+  {"id": "restaurant", "label": "Restaurant", "icon": "ic_restaurant", "route": "restaurant", "order": 3, "enabled": true},
+  {"id": "nearby_place", "label": "Nearby Place", "icon": "ic_nearby", "route": "nearby_place", "order": 4, "enabled": true},
+  {"id": "facility", "label": "Facility", "icon": "ic_facility", "route": "facility", "order": 5, "enabled": true},
+  {"id": "promo_event", "label": "Promo & Event", "icon": "ic_promo_event", "route": "promo_event", "order": 6, "enabled": true},
+  {"id": "settings", "label": "Settings", "icon": "ic_settings", "route": "settings", "order": 7, "enabled": true},
+  {"id": "app", "label": "App", "icon": "ic_apps", "route": "app", "order": 8, "enabled": true}
+]

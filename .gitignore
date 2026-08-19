@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+
+# Internal-only docs
+/IPTV Instructions-240724-final.pdf
+
+# Claude Code local state
+.claude/
+
+# --- Node (server/ + admin-starter/) ---
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+npm-debug.log*
+
+# server uploads (runtime data, not code)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# --- Android (apk/) ---
+apk/local.properties
+apk/**/build/
+apk/.gradle/
+apk/.kotlin/
+apk/.idea/
+apk/*.iml
+apk/captures/
+apk/.cxx/
+
+# Signing — never commit
+*.jks
+*.keystore
+keystore.properties
+
+# Built APKs (build from source instead; attach releases separately if needed)
+*.apk

@@ -1,0 +1,8 @@
+[
+  {"id": "youtube", "name": "YouTube", "iconUrl": "https://picsum.photos/seed/youtube/200", "packageName": "com.google.android.youtube.tv", "launchType": "native_app", "deepLinkUrl": null},
+  {"id": "netflix", "name": "Netflix", "iconUrl": "https://picsum.photos/seed/netflix/200", "packageName": "com.netflix.ninja", "launchType": "native_app", "deepLinkUrl": null},
+  {"id": "vidio", "name": "Vidio.com", "iconUrl": "https://picsum.photos/seed/vidio/200", "packageName": "com.vidio.android", "launchType": "webview_fallback", "deepLinkUrl": "https://www.vidio.com"},
+  {"id": "disneyplus", "name": "Disney+", "iconUrl": "https://picsum.photos/seed/disney/200", "packageName": "com.disney.disneyplus", "launchType": "native_app", "deepLinkUrl": null},
+  {"id": "wetv", "name": "WeTV", "iconUrl": "https://picsum.photos/seed/wetv/200", "packageName": "com.tencent.qqlivei18n", "launchType": "native_app", "deepLinkUrl": null},
+  {"id": "spotify", "name": "Spotify", "iconUrl": "https://picsum.photos/seed/spotify/200", "packageName": "com.spotify.tv.android", "launchType": "native_app", "deepLinkUrl": null}
+]

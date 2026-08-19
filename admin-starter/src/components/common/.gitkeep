@@ -1,0 +1,3 @@
+# Komponen komposit GLOBAL (dibangun di atas shadcn) masuk sini:
+# DataTable, PageHeader, ConfirmDialog, FormField, StatCard, EmptyState, ErrorState, ThemeToggle, Pagination.
+# Dipakai ulang di semua page — jangan copy-paste.

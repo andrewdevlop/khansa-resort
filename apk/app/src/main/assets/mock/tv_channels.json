@@ -1,0 +1,8 @@
+[
+  {"id": "1", "channelName": "TVRI Nasional", "channelNumber": 1, "logoUrl": "https://picsum.photos/seed/tvri/160/90", "streamUrl": null, "inputSourceId": "hdmi1"},
+  {"id": "2", "channelName": "CNN Indonesia", "channelNumber": 2, "logoUrl": "https://picsum.photos/seed/cnn/160/90", "streamUrl": "https://stream.example.com/cnn.m3u8", "inputSourceId": null},
+  {"id": "3", "channelName": "Metro TV", "channelNumber": 3, "logoUrl": "https://picsum.photos/seed/metro/160/90", "streamUrl": null, "inputSourceId": "hdmi1"},
+  {"id": "4", "channelName": "Kompas TV", "channelNumber": 4, "logoUrl": "https://picsum.photos/seed/kompas/160/90", "streamUrl": "https://stream.example.com/kompas.m3u8", "inputSourceId": null},
+  {"id": "5", "channelName": "Trans7", "channelNumber": 5, "logoUrl": "https://picsum.photos/seed/trans7/160/90", "streamUrl": null, "inputSourceId": "hdmi2"},
+  {"id": "6", "channelName": "NET.", "channelNumber": 6, "logoUrl": "https://picsum.photos/seed/net/160/90", "streamUrl": "https://stream.example.com/net.m3u8", "inputSourceId": null}
+]
