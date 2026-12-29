@@ -1,4 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Hotel TV</string>
+    <string name="app_name">KHANSA RESORT</string>
+    <string name="hotel_name">KHANSA RESORT</string>
+    <string name="hotel_subtitle">PUNCAK</string>
+    <string name="welcome_title">Selamat Datang di KHANSA RESORT</string>
+    <string name="welcome_guest">Keluarga Bapak ANDRE</string>
+    <string name="room_label">Villa 2A - Private Pool</string>
+    <string name="menu_food">Pesan Makan</string>
+    <string name="menu_service">Layanan Villa</string>
+    <string name="menu_info">Info Resort</string>
+    <string name="menu_tour">Wisata Sekitar</string>
+    <string name="menu_entertainment">Hiburan</string>
+    <string name="menu_entertainment_sub">APLIKASI &amp; YOUTUBE</string>
+    <string name="menu_bill">Tagihan Saya</string>
+    <string name="facilities_title">FASILITAS</string>
 </resources>
