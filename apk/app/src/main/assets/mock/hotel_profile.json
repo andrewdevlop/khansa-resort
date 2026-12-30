@@ -1,19 +1,19 @@
 {
-  "name": "Arta Hotel",
-  "tagline": "Beachfront Living in the Heart of Canggu",
-  "description": "Arta Hotel adalah hotel bintang 4 yang terletak di jantung Canggu, Bali. Menghadirkan perpaduan kenyamanan modern dengan sentuhan budaya lokal, hotel ini menawarkan akses mudah ke pantai Batu Bolong, kafe hits, dan kehidupan malam Canggu. Nikmati kolam renang infinity, spa, dan restoran dengan pemandangan sawah yang menenangkan.",
-  "logoUrl": "https://picsum.photos/seed/astonlogo/300/120",
-  "phone": "+62-361-8446999",
-  "email": "info@astoncanggu.com",
-  "address": "Jl. Pantai Batu Bolong No.99, Canggu, Bali 80351",
+  "name": "Khansa Resort",
+  "tagline": "Mountain Serenity in the Heart of Puncak",
+  "description": "Khansa Resort adalah resort private villa di Puncak Km. 84, Tugu Utara, Cisarua, Bogor. Dikelilingi sawah dan gunung, dengan infinity pool view sawah dan private pool villa.",
+  "logoUrl": "https://picsum.photos/seed/khansalogo/300/120",
+  "phone": "+62-851-6116-2662",
+  "email": "info@khansaresort.com",
+  "address": "Jl. Raya Puncak Km. 84, Tugu Utara, Cisarua, Bogor, Jawa Barat 16750",
   "checkInTime": "14:00",
   "checkOutTime": "12:00",
   "receptionHours": "24 Jam",
-  "highlights": ["Infinity Pool", "Beach Access", "Spa & Wellness", "Rooftop Bar", "Free High-Speed WiFi"],
+  "highlights": ["Infinity Pool View Sawah", "Private Pool Villa", "Mountain View", "Sunset View", "Parkir Gratis"],
   "gallery": [
-    "https://picsum.photos/seed/lobby/800/450",
-    "https://picsum.photos/seed/pool/800/450",
-    "https://picsum.photos/seed/room/800/450",
-    "https://picsum.photos/seed/beachview/800/450"
+    "https://picsum.photos/seed/khansapool/800/450",
+    "https://picsum.photos/seed/khansavilla/800/450",
+    "https://picsum.photos/seed/khansamountain/800/450",
+    "https://picsum.photos/seed/khansasunset/800/450"
   ]
 }
