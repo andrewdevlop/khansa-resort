@@ -1,6 +1,6 @@
 [
-  {"id": "e1", "name": "Sunset Live Music", "imageUrl": "https://picsum.photos/seed/livemusic/600/400", "description": "Live acoustic session setiap Jumat sore di Rooftop Bar.", "date": "Setiap Jumat, 17:00", "location": "Rooftop Bar", "tags": ["Musik"]},
-  {"id": "e2", "name": "Balinese Cultural Night", "imageUrl": "https://picsum.photos/seed/cultural/600/400", "description": "Pertunjukan tari Bali & gamelan dengan buffet tradisional.", "date": "10 Jul 2026, 19:00", "location": "Sawah Restaurant", "tags": ["Budaya"]},
-  {"id": "e3", "name": "Yoga by the Pool", "imageUrl": "https://picsum.photos/seed/yoga/600/400", "description": "Morning yoga session gratis untuk tamu.", "date": "Setiap Sabtu, 07:00", "location": "Pool Area", "tags": ["Wellness"]},
-  {"id": "e4", "name": "Pool Party Weekend", "imageUrl": "https://picsum.photos/seed/poolparty/600/400", "description": "DJ set, cocktail, dan BBQ di tepi kolam.", "date": "18 Jul 2026, 15:00", "location": "Infinity Pool", "tags": ["Party"]}
+  {"id": "e1", "name": "Live Music Sunset Puncak", "imageUrl": "https://picsum.photos/seed/khansamusic/800/450"},
+  {"id": "e2", "name": "BBQ Night Keluarga", "imageUrl": "https://picsum.photos/seed/khansabbq/800/450"},
+  {"id": "e3", "name": "Senam Pagi Kebun Teh", "imageUrl": "https://picsum.photos/seed/khansasenam/800/450"},
+  {"id": "e4", "name": "Api Unggun & Jagung Bakar", "imageUrl": "https://picsum.photos/seed/khansaapi/800/450"}
 ]
