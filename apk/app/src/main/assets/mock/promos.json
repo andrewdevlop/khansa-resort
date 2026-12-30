@@ -1,6 +1,6 @@
 [
-  {"id": "p1", "name": "Tuesdays 30% Off Sushi", "imageUrl": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=1200&q=80", "description": "Diskon 30% semua menu sushi setiap Selasa di Sushi Bar Umami. Sake shots hanya 30rb.", "validUntil": "31 Des 2026", "tags": ["F&B"]},
-  {"id": "p2", "name": "Romantic Dinner Package", "imageUrl": "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=1200&q=80", "description": "Paket candle light dinner 4 course untuk 2 orang di Sawah Restaurant.", "validUntil": "31 Des 2026", "tags": ["Couple"]},
-  {"id": "p3", "name": "Spa 60 Menit + High Tea", "imageUrl": "https://picsum.photos/seed/spapromo/600/400", "description": "Relaksasi 60 menit plus afternoon high tea hanya 350rb.", "validUntil": "30 Nov 2026", "tags": ["Wellness"]},
-  {"id": "p4", "name": "Stay 3 Pay 2", "imageUrl": "https://picsum.photos/seed/stay3/600/400", "description": "Menginap 3 malam bayar 2 malam untuk booking langsung.", "validUntil": "31 Des 2026", "tags": ["Room"]}
+  {"id": "p1", "name": "Stay 3 Pay 2 - Villa Private Pool", "imageUrl": "https://picsum.photos/seed/khansapromo1/800/450"},
+  {"id": "p2", "name": "Romantic Dinner Sunset Puncak", "imageUrl": "https://picsum.photos/seed/khansapromo2/800/450"},
+  {"id": "p3", "name": "Family BBQ + Jagung Bakar", "imageUrl": "https://picsum.photos/seed/khansapromo3/800/450"},
+  {"id": "p4", "name": "Weekend Puncak - Gratis Kopi Puncak", "imageUrl": "https://picsum.photos/seed/khansapromo4/800/450"}
 ]
