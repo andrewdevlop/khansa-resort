@@ -1,5 +1,5 @@
 [
-  {"id": "1", "type": "image", "url": "https://picsum.photos/seed/tuesdaypromo/800/500", "title": "TUESDAYS 30% OFF SUSHI", "durationSec": 6},
-  {"id": "2", "type": "image", "url": "https://picsum.photos/seed/romanticbanner/800/500", "title": "Romantic Dinner Package", "durationSec": 6},
-  {"id": "3", "type": "image", "url": "https://picsum.photos/seed/spabanner/800/500", "title": "Serenity Spa Special", "durationSec": 6}
+  {"id": "1", "type": "image", "url": "https://picsum.photos/seed/khansabanner1/1200/400"},
+  {"id": "2", "type": "image", "url": "https://picsum.photos/seed/khansabanner2/1200/400"},
+  {"id": "3", "type": "image", "url": "https://picsum.photos/seed/khansabanner3/1200/400"}
 ]
