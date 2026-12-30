@@ -1,5 +1,5 @@
 [
-  {"id": "rt1", "name": "Deluxe Room", "imageUrl": "https://picsum.photos/seed/deluxe/600/400", "description": "35 m², king bed, balcony pool view.", "tags": ["King", "35m2"]},
-  {"id": "rt2", "name": "Premier Suite", "imageUrl": "https://picsum.photos/seed/suite/600/400", "description": "60 m², living room, private terrace.", "tags": ["Suite", "60m2"]},
-  {"id": "rt3", "name": "Family Room", "imageUrl": "https://picsum.photos/seed/family/600/400", "description": "45 m², 2 queen beds, ideal untuk keluarga.", "tags": ["Family", "45m2"]}
+  {"id": "rt1", "name": "Deluxe Villa Garden View", "imageUrl": "https://picsum.photos/seed/khansadeluxe/800/450"},
+  {"id": "rt2", "name": "Family Villa 2 Bedroom", "imageUrl": "https://picsum.photos/seed/khansafamily/800/450"},
+  {"id": "rt3", "name": "Private Pool Villa 3 Bedroom", "imageUrl": "https://picsum.photos/seed/khansapoolvilla/800/450"}
 ]
