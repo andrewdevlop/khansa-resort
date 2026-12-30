@@ -1,8 +1,8 @@
 [
-  {"id": "f1", "name": "Infinity Pool", "imageUrl": "https://picsum.photos/seed/infinity/600/600", "description": "Kolam renang infinity menghadap sawah.", "openHours": "06:00 - 21:00", "location": "Level 2", "category": "Rekreasi", "tags": ["Swimming"]},
-  {"id": "f5", "name": "Kids Club", "imageUrl": "https://picsum.photos/seed/kids/600/600", "description": "Area bermain anak dengan pengawasan.", "openHours": "09:00 - 18:00", "location": "Level 2", "category": "Rekreasi", "tags": ["Family"]},
-  {"id": "f2", "name": "Fitness Center", "imageUrl": "https://picsum.photos/seed/gym/600/600", "description": "Gym lengkap 24 jam dengan peralatan modern.", "openHours": "24 Jam", "location": "Level 1", "category": "Kebugaran & Spa", "tags": ["Gym"]},
-  {"id": "f3", "name": "Serenity Spa", "imageUrl": "https://picsum.photos/seed/spa/600/600", "description": "Traditional Balinese massage & treatment.", "openHours": "10:00 - 22:00", "location": "Level 1", "category": "Kebugaran & Spa", "tags": ["Spa"]},
-  {"id": "f4", "name": "Laundry Service", "imageUrl": "https://picsum.photos/seed/laundry/600/600", "description": "Layanan cuci & setrika same-day.", "openHours": "08:00 - 18:00", "location": "Basement", "category": "Layanan", "tags": ["Service"]},
-  {"id": "f6", "name": "Business Center", "imageUrl": "https://picsum.photos/seed/business/600/600", "description": "Ruang kerja, printing, dan meeting room kecil.", "openHours": "08:00 - 20:00", "location": "Lobby", "category": "Layanan", "tags": ["Business"]}
+  {"id": "f1", "name": "Private Pool Villa", "imageUrl": "https://picsum.photos/seed/khansapool/800/450"},
+  {"id": "f2", "name": "Kids Playground", "imageUrl": "https://picsum.photos/seed/khansakids/800/450"},
+  {"id": "f3", "name": "Kebun & Jogging Track Puncak", "imageUrl": "https://picsum.photos/seed/khansakebun/800/450"},
+  {"id": "f4", "name": "Spa Puncak", "imageUrl": "https://picsum.photos/seed/khansspa/800/450"},
+  {"id": "f5", "name": "Laundry Service", "imageUrl": "https://picsum.photos/seed/khansalaundry/800/450"},
+  {"id": "f6", "name": "Meeting & Gathering Room", "imageUrl": "https://picsum.photos/seed/khansameeting/800/450"}
 ]
