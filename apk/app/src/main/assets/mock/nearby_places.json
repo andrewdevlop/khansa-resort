@@ -1,11 +1,11 @@
 [
-  {"id": "n1", "name": "Pantai Batu Bolong", "imageUrl": "https://picsum.photos/seed/batubolong/600/600", "description": "Pantai surfing ikonik dengan sunset menakjubkan.", "distance": "0.4 km", "location": "Canggu", "category": "Wisata", "tags": ["Wisata"]},
-  {"id": "n2", "name": "Tanah Lot Temple", "imageUrl": "https://picsum.photos/seed/tanahlot/600/600", "description": "Pura di atas batu karang tepi laut.", "distance": "12 km", "location": "Tabanan", "category": "Wisata", "tags": ["Budaya"]},
-  {"id": "n3", "name": "Echo Beach", "imageUrl": "https://picsum.photos/seed/echobeach/600/600", "description": "Spot surfing & kafe tepi pantai populer.", "distance": "1.5 km", "location": "Canggu", "category": "Wisata", "tags": ["Pantai"]},
-  {"id": "n4", "name": "Canggu Market", "imageUrl": "https://picsum.photos/seed/market/600/600", "description": "Pasar seni & oleh-oleh khas Bali.", "distance": "1.2 km", "location": "Canggu", "category": "Belanja", "tags": ["Belanja"]},
-  {"id": "n5", "name": "Pepito Supermarket", "imageUrl": "https://picsum.photos/seed/pepito/600/600", "description": "Supermarket lengkap 24 jam untuk kebutuhan harian.", "distance": "0.9 km", "location": "Canggu", "category": "Belanja", "tags": ["Belanja"]},
-  {"id": "n6", "name": "BIMC Hospital", "imageUrl": "https://picsum.photos/seed/hospital/600/600", "description": "Rumah sakit internasional 24 jam.", "distance": "3.5 km", "location": "Kuta", "category": "Kesehatan", "tags": ["Hospital"]},
-  {"id": "n7", "name": "Apotek Kimia Farma", "imageUrl": "https://picsum.photos/seed/apotek/600/600", "description": "Apotek & klinik terdekat, buka sampai malam.", "distance": "1.0 km", "location": "Canggu", "category": "Kesehatan", "tags": ["Apotek"]},
-  {"id": "n8", "name": "The Lawn Beach Club", "imageUrl": "https://picsum.photos/seed/beachclub/600/600", "description": "Beach club populer untuk sunset & musik.", "distance": "0.8 km", "location": "Canggu", "category": "Kuliner", "tags": ["Beach Club"]},
-  {"id": "n9", "name": "La Brisa Bali", "imageUrl": "https://picsum.photos/seed/labrisa/600/600", "description": "Restoran & bar tepi pantai bergaya rustic.", "distance": "2.1 km", "location": "Canggu", "category": "Kuliner", "tags": ["Dining"]}
+  {"id": "n1", "name": "Taman Safari Indonesia", "imageUrl": "https://picsum.photos/seed/safari/800/450"},
+  {"id": "n2", "name": "Kebun Raya Cibodas", "imageUrl": "https://picsum.photos/seed/cibodas/800/450"},
+  {"id": "n3", "name": "Puncak Pass", "imageUrl": "https://picsum.photos/seed/puncakpass/800/450"},
+  {"id": "n4", "name": "Telaga Warna", "imageUrl": "https://picsum.photos/seed/telagawarna/800/450"},
+  {"id": "n5", "name": "Masjid Atta'awun Puncak", "imageUrl": "https://picsum.photos/seed/attaawun/800/450"},
+  {"id": "n6", "name": "Cimory Dairyland Puncak", "imageUrl": "https://picsum.photos/seed/cimory/800/450"},
+  {"id": "n7", "name": "Kebun Teh Gunung Mas", "imageUrl": "https://picsum.photos/seed/teh/800/450"},
+  {"id": "n8", "name": "Little Venice Kota Bunga", "imageUrl": "https://picsum.photos/seed/venice/800/450"},
+  {"id": "n9", "name": "Curug Cilember", "imageUrl": "https://picsum.photos/seed/curug/800/450"}
 ]
