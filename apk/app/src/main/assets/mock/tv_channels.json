@@ -1,8 +1,8 @@
 [
-  {"id": "1", "channelName": "TVRI Nasional", "channelNumber": 1, "logoUrl": "https://picsum.photos/seed/tvri/160/90", "streamUrl": null, "inputSourceId": "hdmi1"},
-  {"id": "2", "channelName": "CNN Indonesia", "channelNumber": 2, "logoUrl": "https://picsum.photos/seed/cnn/160/90", "streamUrl": "https://stream.example.com/cnn.m3u8", "inputSourceId": null},
-  {"id": "3", "channelName": "Metro TV", "channelNumber": 3, "logoUrl": "https://picsum.photos/seed/metro/160/90", "streamUrl": null, "inputSourceId": "hdmi1"},
-  {"id": "4", "channelName": "Kompas TV", "channelNumber": 4, "logoUrl": "https://picsum.photos/seed/kompas/160/90", "streamUrl": "https://stream.example.com/kompas.m3u8", "inputSourceId": null},
-  {"id": "5", "channelName": "Trans7", "channelNumber": 5, "logoUrl": "https://picsum.photos/seed/trans7/160/90", "streamUrl": null, "inputSourceId": "hdmi2"},
-  {"id": "6", "channelName": "NET.", "channelNumber": 6, "logoUrl": "https://picsum.photos/seed/net/160/90", "streamUrl": "https://stream.example.com/net.m3u8", "inputSourceId": null}
+  {"id": "1", "name": "TVRI Nasional", "logoUrl": "https://picsum.photos/seed/tvri/160/90", "streamUrl": "https://ott-balancer.tvri.go.id/live/eds/TVRINasional/hls/TVRINasional.m3u8", "inputSourceId": null},
+  {"id": "2", "name": "CNN Indonesia", "logoUrl": "https://picsum.photos/seed/cnn/160/90", "streamUrl": "https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/index.m3u8", "inputSourceId": null},
+  {"id": "3", "name": "Metro TV", "logoUrl": "https://picsum.photos/seed/metro/160/90", "streamUrl": "https://cdn10.vidio.com/live/7339.m3u8", "inputSourceId": null},
+  {"id": "4", "name": "Kompas TV", "logoUrl": "https://picsum.photos/seed/kompas/160/90", "streamUrl": "https://cdn10.vidio.com/live/7340.m3u8", "inputSourceId": null},
+  {"id": "5", "name": "Trans7", "logoUrl": "https://picsum.photos/seed/trans7/160/90", "streamUrl": "https://cdn10.vidio.com/live/7341.m3u8", "inputSourceId": null},
+  {"id": "6", "name": "NET.", "logoUrl": "https://picsum.photos/seed/net/160/90", "streamUrl": "https://cdn10.vidio.com/live/7338.m3u8", "inputSourceId": null}
 ]
