@@ -1,6 +1,7 @@
 package com.tera.hoteltv.presentation.welcome
 
 import androidx.compose.foundation.focusable
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -112,6 +113,7 @@ fun WelcomeScreen(
         Box(
             Modifier
                 .fillMaxSize()
+                .clickable { onExplore() }
                 .focusRequester(focus)
                 .focusable()
                 .onKeyEvent { e ->
@@ -189,7 +191,13 @@ private fun remember0(): FocusRequester = androidx.compose.runtime.remember { Fo
 
 @Composable
 private fun LangChip(label: String, selected: Boolean, onClick: () -> Unit) {
-    FocusableSurface(onClick = onClick, modifier = Modifier.height(52.dp)) {
+    Surface(
+        onClick = onClick,
+        modifier = Modifier.height(52.dp),
+        shape = RoundedCornerShape(26.dp),
+        color = if (selected) Color(0xFF1A1A1A) else Color.Transparent,
+        border = BorderStroke(1.dp, if (selected) AccentGold else Color.White.copy(alpha = 0.4f))
+    ) {
         Box(Modifier.padding(horizontal = 22.dp), contentAlignment = Alignment.Center) {
             Text(
                 label,
