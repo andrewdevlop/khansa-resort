@@ -1,1 +1,7 @@
-{"ssid": "AstonCanggu-Guest", "password": "welcome2026", "qrCodeUrl": "https://picsum.photos/seed/wifiqr/300/300"}
+{
+  "ssid": "KhansaResort-Guest",
+  "password": "welcome2026",
+  "username": "villa2a",
+  "pin": "123456",
+  "qrPayload": "WIFI:S:KhansaResort-Guest;T:WPA;P:welcome2026;;"
+}
