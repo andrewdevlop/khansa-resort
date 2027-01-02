@@ -1,7 +1,6 @@
 package com.tera.hoteltv.presentation.welcome
 
 import androidx.compose.foundation.focusable
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -15,6 +14,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.KeyboardArrowLeft
 import androidx.compose.material.icons.filled.KeyboardArrowRight
 import androidx.compose.material.icons.outlined.Cloud
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -26,6 +27,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
@@ -41,7 +43,6 @@ import com.tera.hoteltv.domain.model.AppConfig
 import com.tera.hoteltv.domain.repository.AppConfigRepository
 import com.tera.hoteltv.domain.repository.ConfigRepository
 import com.tera.hoteltv.domain.repository.HotelProfileRepository
-import com.tera.hoteltv.presentation.common.FocusableSurface
 import com.tera.hoteltv.presentation.common.HotelBackground
 import com.tera.hoteltv.presentation.common.formatDate
 import com.tera.hoteltv.presentation.common.formatTime
@@ -56,8 +57,8 @@ import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 data class WelcomeUi(
-    val title: String = "Dear Guest",
-    val subtitle: String = "Welcome",
+    val title: String = "KHANSA RESORT",
+    val subtitle: String = "Welcome to KHANSA RESORT",
     val backgroundUrl: String = "",
     val language: String = "id"
 )
@@ -77,9 +78,16 @@ class WelcomeViewModel @Inject constructor(
             val app = runCatching { appConfigRepository.getConfig() }.getOrDefault(AppConfig())
             val hotel = runCatching { hotelProfileRepository.getProfile().name }.getOrNull()
             val lang = runCatching { configRepository.config.first().language }.getOrDefault("id")
+            fun khansaBrand(value: String): String = value
+                .replace(Regex("(?i)Aston\\s+Canggu"), "KHANSA RESORT")
+                .replace(Regex("(?i)Arta\\s+Hotel"), "KHANSA RESORT")
+                .replace(Regex("(?i)Aston"), "KHANSA RESORT")
+
             _ui.value = WelcomeUi(
-                title = app.welcomeTitle,
-                subtitle = app.welcomeSubtitle.ifBlank { "Welcome to ${hotel ?: "Hotel"}" },
+                title = khansaBrand(app.welcomeTitle).ifBlank { "KHANSA RESORT" },
+                subtitle = khansaBrand(app.welcomeSubtitle).ifBlank {
+                    "Welcome to ${khansaBrand(hotel ?: "KHANSA RESORT")}"
+                },
                 backgroundUrl = app.backgroundUrl,
                 language = lang
             )
@@ -113,14 +121,11 @@ fun WelcomeScreen(
         Box(
             Modifier
                 .fillMaxSize()
-                .clickable { onExplore() }
-                .focusRequester(focus)
-                .focusable()
+                // Parent only handles language navigation. The OK button owns activation/focus.
                 .onKeyEvent { e ->
                     if (e.type != KeyEventType.KeyDown) return@onKeyEvent false
                     when (e.key) {
                         Key.DirectionLeft, Key.DirectionRight -> { viewModel.toggleLanguage(); true }
-                        Key.DirectionCenter, Key.Enter, Key.NumPadEnter -> { onEnter(); true }
                         else -> false
                     }
                 }
@@ -176,9 +181,38 @@ fun WelcomeScreen(
                 Spacer(Modifier.width(8.dp))
                 Text("Pilih Bahasa", color = TextSecondary, style = MaterialTheme.typography.bodyLarge)
                 Spacer(Modifier.width(28.dp))
-                Text("OK", color = AccentGold, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.bodyLarge)
-                Spacer(Modifier.width(8.dp))
-                Text("Masuk ke Menu Utama", color = TextSecondary, style = MaterialTheme.typography.bodyLarge)
+                Button(
+                    onClick = { onEnter() },
+                    modifier = Modifier
+                        .height(72.dp)
+                        .width(420.dp)
+                        .focusRequester(focus)
+                        .focusable()
+                        .onKeyEvent { event ->
+                            if (event.type != KeyEventType.KeyDown) return@onKeyEvent false
+                            when (event.key) {
+                                Key.Enter,
+                                Key.NumPadEnter,
+                                Key.DirectionCenter,
+                                Key.ButtonA -> {
+                                    onEnter()
+                                    true
+                                }
+                                else -> false
+                            }
+                        },
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = AccentGold,
+                        contentColor = Color(0xFF101010)
+                    )
+                ) {
+                    Text(
+                        "OK - MASUK KE MENU UTAMA",
+                        fontWeight = FontWeight.Bold,
+                        style = MaterialTheme.typography.titleMedium
+                    )
+                }
             }
         }
     }
