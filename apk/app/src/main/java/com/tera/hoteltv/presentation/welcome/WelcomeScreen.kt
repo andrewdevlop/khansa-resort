@@ -1,5 +1,5 @@
 package com.tera.hoteltv.presentation.welcome
-
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
